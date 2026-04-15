@@ -1,0 +1,55 @@
+# Editor metadata
+.vscode/settings.json
+.vscode/*.db
+.vscode/ipch/
+.idea/
+*.code-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python helper caches / virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Linux port build outputs
+linux/build/
+linux/nes_emu
+linux/game.nes
+linux/test.nes
+
+# Native build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.gcda
+*.gcno
+*.gcov
+
+# Embedded / Arduino / PlatformIO outputs
+.pio/
+.arduinoIDE/
+*.elf
+*.map
+*.bin
+*.hex
+*.uf2
+*.bootloader.bin
+*.partitions.bin
+
+# Emulator local save files
+*.sav
+*.snss
+
+# Generated tile extraction output
+tools/*_tiles/
