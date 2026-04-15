@@ -408,6 +408,7 @@ nes_rom.c 解析 mapper_number
 - [03-esp32-port-in-practice.md](03-esp32-port-in-practice.md)
 - [06-debugging-and-performance.md](06-debugging-and-performance.md)
 - [07-mapper-debugging.md](07-mapper-debugging.md)
+- [08-netplay-design.md](08-netplay-design.md)
 
 ## 15. 最后收束成一句话
 
@@ -428,3 +429,4 @@ nes_rom.c 解析 mapper_number
 - 实战移植清单： [05-porting-playbook.md](05-porting-playbook.md)
 - 调试和性能： [06-debugging-and-performance.md](06-debugging-and-performance.md)
 - Mapper 深入： [07-mapper-debugging.md](07-mapper-debugging.md)
+- 网络联机： [08-netplay-design.md](08-netplay-design.md)

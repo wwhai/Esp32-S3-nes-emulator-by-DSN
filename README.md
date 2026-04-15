@@ -122,10 +122,11 @@ ESP32 示例仍然保留，但在这个 fork 中，它更像一个“现成的�
 4. [docs/nes-porting-series/04-linux-sdl-port.md](docs/nes-porting-series/04-linux-sdl-port.md)
 5. [docs/nes-porting-series/05-porting-playbook.md](docs/nes-porting-series/05-porting-playbook.md)
 
-如果你已经在排查兼容性或时序问题，再继续看：
+如果你已经在排查兼容性、时序或联机问题，再继续看：
 
 1. [docs/nes-porting-series/06-debugging-and-performance.md](docs/nes-porting-series/06-debugging-and-performance.md)
 2. [docs/nes-porting-series/07-mapper-debugging.md](docs/nes-porting-series/07-mapper-debugging.md)
+3. [docs/nes-porting-series/08-netplay-design.md](docs/nes-porting-series/08-netplay-design.md)
 
 ## 文档入口
 

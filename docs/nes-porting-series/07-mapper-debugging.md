@@ -290,3 +290,7 @@ MMC3 最容易暴露问题的一段，是 `irq.latch`、`irq.counter`、`irq.ena
 如果你接下来在查真实故障，配合：
 
 - [06-debugging-and-performance.md](06-debugging-and-performance.md)
+
+如果你接下来准备做远程双人、掉线恢复或联机重同步，再看：
+
+- [08-netplay-design.md](08-netplay-design.md)
